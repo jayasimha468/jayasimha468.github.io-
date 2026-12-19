@@ -4,171 +4,564 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jai Simha - AI/ML Engineer Portfolio">
-    <title>Jai Simha | AI/ML Engineer</title>
+
+    <meta name="description" content="Jai Simha - AI/ML Engineer and B.Tech AIML Graduate. Explore my machine learning, deep learning and AI projects.">
+
+    <meta name="author" content="Jai Simha">
+
+    <title>Jai Simha | AI/ML Engineer Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <nav class="navbar">
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar container">
+
             <a href="#home" class="logo">Jai<span>.</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
         </nav>
     </header>
 
+
     <main>
+
+        <!-- HOME SECTION -->
+
         <section id="home" class="hero">
-            <p class="greeting">HELLO, I'M</p>
-            <h1>Jai Simha</h1>
-            <h2>AI/ML Engineer</h2>
 
-            <p class="intro">
-                I build intelligent solutions using Artificial
-                Intelligence, Machine Learning and Python.
-                Passionate about solving real-world problems
-                through technology.
-            </p>
+            <div class="container hero-content">
 
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary">
-                    Explore Projects
-                </a>
-                <a href="#contact" class="btn secondary">
-                    Contact Me
-                </a>
+                <div class="hero-text">
+
+                    <p class="eyebrow">
+                        HELLO, I'M
+                    </p>
+
+                    <h1>
+                        Jai Simha
+                    </h1>
+
+                    <h2>
+                        AI/ML Engineer
+                    </h2>
+
+                    <p class="hero-description">
+                        B.Tech graduate specializing in Artificial
+                        Intelligence and Machine Learning.
+                        I build practical AI solutions using Python,
+                        Machine Learning, Deep Learning and NLP.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            Explore Projects
+                        </a>
+
+                        <a href="assets/Jai_Simha_Resume.pdf"
+                           class="btn btn-outline"
+                           download>
+                            Download Resume
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://github.com/jayasimha468"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/jayasimha-obulam-3237b6294/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <img src="assets/profile.jpg"
+                         alt="Jai Simha - AI ML Engineer"
+                         onerror="this.style.display='none';">
+
+                    <div class="image-decoration"></div>
+
+                </div>
+
             </div>
 
-            <p class="location">India | Open to Opportunities</p>
         </section>
+
+
+        <!-- ABOUT SECTION -->
 
         <section id="about" class="section">
-            <p class="tag">INTRODUCTION</p>
-            <h2>About Me</h2>
 
-            <p>
-                I am a B.Tech graduate in Artificial Intelligence
-                and Machine Learning with a Computer Science
-                Engineering background.
-            </p>
+            <div class="container">
 
-            <p>
-                I have worked on practical projects involving
-                Machine Learning, Deep Learning, Computer Vision
-                and Retrieval-Augmented Generation.
-            </p>
+                <p class="section-tag">INTRODUCTION</p>
 
-            <p>
-                My goal is to develop reliable AI solutions
-                that solve real-world problems.
-            </p>
-        </section>
+                <h2 class="section-title">About Me</h2>
 
-        <section id="skills" class="section">
-            <p class="tag">WHAT I WORK WITH</p>
-            <h2>Technical Skills</h2>
+                <div class="about-content">
 
-            <div class="skill-list">
-                <span>Python</span>
-                <span>Machine Learning</span>
-                <span>Deep Learning</span>
-                <span>SQL</span>
-                <span>Computer Vision</span>
-                <span>NLP</span>
-                <span>FastAPI</span>
-                <span>Streamlit</span>
-                <span>Git & GitHub</span>
-                <span>FAISS</span>
+                    <p>
+                        I am a B.Tech graduate in Artificial Intelligence
+                        and Machine Learning with a Computer Science
+                        Engineering background.
+                    </p>
+
+                    <p>
+                        I have developed projects involving Machine
+                        Learning, Deep Learning, Computer Vision,
+                        Natural Language Processing and Retrieval-
+                        Augmented Generation.
+                    </p>
+
+                    <p>
+                        Through internships and hands-on projects,
+                        I have gained practical experience in applying
+                        AI and ML techniques to real-world problems.
+                    </p>
+
+                    <p>
+                        I am looking for opportunities where I can
+                        contribute my technical knowledge, improve
+                        my engineering skills and build impactful
+                        intelligent applications.
+                    </p>
+
+                </div>
+
             </div>
+
         </section>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section id="skills" class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-tag">MY EXPERTISE</p>
+
+                <h2 class="section-title">Technical Skills</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Machine Learning</h3>
+                        <div class="skill-tags">
+                            <span>Scikit-learn</span>
+                            <span>XGBoost</span>
+                            <span>Classification</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Deep Learning & AI</h3>
+                        <div class="skill-tags">
+                            <span>Transfer Learning</span>
+                            <span>ResNet50</span>
+                            <span>NLP</span>
+                            <span>RAG</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Frameworks & Tools</h3>
+                        <div class="skill-tags">
+                            <span>FastAPI</span>
+                            <span>Streamlit</span>
+                            <span>FAISS</span>
+                            <span>Git & GitHub</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Data Analysis</h3>
+                        <div class="skill-tags">
+                            <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>Matplotlib</span>
+                            <span>Plotly</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Databases & Retrieval</h3>
+                        <div class="skill-tags">
+                            <span>SQLite</span>
+                            <span>BM25</span>
+                            <span>Vector Search</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
 
         <section id="projects" class="section">
-            <p class="tag">MY WORK</p>
-            <h2>Featured Projects</h2>
 
-            <div class="project-grid">
+            <div class="container">
 
-                <article class="project-card">
-                    <h3>HematoVision</h3>
+                <p class="section-tag">WHAT I'VE BUILT</p>
+
+                <h2 class="section-title">Featured Projects</h2>
+
+                <p class="section-description">
+                    Practical projects demonstrating my experience
+                    with AI, Machine Learning and Data Science.
+                </p>
+
+                <div class="projects-grid">
+
+                    <!-- PROJECT 1 -->
+
+                    <article class="project-card">
+
+                        <div class="project-number">01</div>
+
+                        <h3>HematoVision</h3>
+
+                        <p>
+                            Advanced blood cell classification using
+                            ResNet50 transfer learning and image
+                            augmentation to classify blood cell images.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>ResNet50</span>
+                            <span>Deep Learning</span>
+                        </div>
+
+                        <a href="https://github.com/jayasimha468/BloodCellClassifier"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub Repository ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article class="project-card">
+
+                        <div class="project-number">02</div>
+
+                        <h3>CreditGuard</h3>
+
+                        <p>
+                            Credit card fraud detection using XGBoost,
+                            oversampling and dynamic thresholding,
+                            with a FastAPI prediction endpoint.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>XGBoost</span>
+                            <span>FastAPI</span>
+                        </div>
+
+                        <a href="https://github.com/jayasimha468"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            Explore GitHub ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PROJECT 3 -->
+
+                    <article class="project-card">
+
+                        <div class="project-number">03</div>
+
+                        <h3>Customer Churn Prediction</h3>
+
+                        <p>
+                            Machine learning application that predicts
+                            customer churn using Logistic Regression
+                            and the IBM Telco dataset.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Streamlit</span>
+                        </div>
+
+                        <a href="https://github.com/jayasimha468/Customer-Churn-Prediction"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            GitHub Repository ↗
+                        </a>
+
+                        <a href="https://customer-churn-prediction-638sv2ucqr4kb9qideundj.streamlit.app/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            Live Demo ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PROJECT 4 -->
+
+                    <article class="project-card">
+
+                        <div class="project-number">04</div>
+
+                        <h3>RAG Document Chatbot</h3>
+
+                        <p>
+                            AI-powered document question-answering
+                            application using hybrid retrieval,
+                            FAISS, BM25 and Reciprocal Rank Fusion.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>FAISS</span>
+                            <span>BM25</span>
+                            <span>RAG</span>
+                        </div>
+
+                        <a href="https://github.com/jayasimha468/RAG-Based-AI-Document-Chatbot"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            GitHub Repository ↗
+                        </a>
+
+                        <a href="https://rag-based-ai-document-chatbot-nn9grzn8ckqkgdzinyez3o.streamlit.app/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            Live Demo ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+
+        <section id="experience" class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-tag">MY JOURNEY</p>
+
+                <h2 class="section-title">Internship Experience</h2>
+
+                <div class="experience-grid">
+
+                    <article class="experience-card">
+
+                        <span class="experience-duration">
+                            4 Months
+                        </span>
+
+                        <h3>Artificial Intelligence Intern</h3>
+
+                        <h4>SkillDzire</h4>
+
+                        <p>
+                            Completed a four-month internship in
+                            the Artificial Intelligence domain,
+                            gaining practical exposure to AI concepts
+                            and technical project development.
+                        </p>
+
+                    </article>
+
+                    <article class="experience-card">
+
+                        <span class="experience-duration">
+                            3 Months
+                        </span>
+
+                        <h3>Internship Trainee</h3>
+
+                        <h4>SmartBridge</h4>
+
+                        <p>
+                            Worked on HematoVision, a blood cell
+                            classification project using ResNet50
+                            transfer learning and deep learning.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+
+        <section id="education" class="section">
+
+            <div class="container">
+
+                <p class="section-tag">ACADEMIC BACKGROUND</p>
+
+                <h2 class="section-title">Education</h2>
+
+                <div class="education-card">
+
+                    <h3>B.Tech – Artificial Intelligence and Machine Learning</h3>
+
                     <p>
-                        Blood cell classification using ResNet50
-                        transfer learning and computer vision.
+                        Kandula Obul Reddy Memorial College of Engineering
                     </p>
-                    <span>Python · Deep Learning · ResNet50</span>
-                    <a href="https://github.com/jayasimha468/BloodCellClassifier"
-                       target="_blank" rel="noopener noreferrer">
-                        View Project →
-                    </a>
-                </article>
 
-                <article class="project-card">
-                    <h3>CreditGuard</h3>
-                    <p>
-                        Credit card fraud detection using XGBoost,
-                        oversampling and dynamic thresholding.
-                    </p>
-                    <span>Python · XGBoost · FastAPI</span>
+                    <span>2022 – 2026</span>
+
+                </div>
+
+                <div class="education-card">
+
+                    <h3>Intermediate (12th)</h3>
+
+                    <p>Sri Sai Chaitanya Junior College</p>
+
+                    <span>2022</span>
+
+                </div>
+
+                <div class="education-card">
+
+                    <h3>Secondary School (10th)</h3>
+
+                    <p>Balayogi Gurukulam</p>
+
+                    <span>2020</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact" class="section contact-section">
+
+            <div class="container">
+
+                <p class="section-tag">LET'S CONNECT</p>
+
+                <h2 class="section-title">Get In Touch</h2>
+
+                <p class="section-description">
+                    I am open to entry-level AI/ML and Data Science
+                    opportunities. Let's connect and discuss
+                    potential opportunities.
+                </p>
+
+                <div class="contact-buttons">
+
                     <a href="https://github.com/jayasimha468"
-                       target="_blank" rel="noopener noreferrer">
-                        View GitHub →
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        GitHub
                     </a>
-                </article>
 
-                <article class="project-card">
-                    <h3>Customer Churn Prediction</h3>
-                    <p>
-                        Predicting customer churn using
-                        machine learning classification.
-                    </p>
-                    <span>Python · Logistic Regression · Streamlit</span>
-                    <a href="https://github.com/jayasimha468/Customer-Churn-Prediction"
-                       target="_blank" rel="noopener noreferrer">
-                        View Project →
+                    <a href="https://www.linkedin.com/in/jayasimha-obulam-3237b6294/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        LinkedIn
                     </a>
-                </article>
 
-                <article class="project-card">
-                    <h3>RAG Document Chatbot</h3>
-                    <p>
-                        An AI document chatbot using semantic
-                        search and hybrid retrieval.
-                    </p>
-                    <span>Python · FAISS · BM25 · RAG</span>
-                    <a href="https://github.com/jayasimha468/RAG-Based-AI-Document-Chatbot"
-                       target="_blank" rel="noopener noreferrer">
-                        View Project →
-                    </a>
-                </article>
+                </div>
 
             </div>
+
         </section>
 
-        <section id="contact" class="section">
-            <p class="tag">GET IN TOUCH</p>
-            <h2>Let's Connect</h2>
-            <p>Interested in AI/ML opportunities and collaborations.</p>
-
-            <div class="contact-links">
-                <a href="https://github.com/jayasimha468"
-                   target="_blank" rel="noopener noreferrer">GitHub</a>
-
-                <a href="https://www.linkedin.com/in/jayasimha-obulam-3237b6294/"
-                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            </div>
-        </section>
     </main>
 
-    <footer>
-        <p>© 2026 Jai Simha. All Rights Reserved.</p>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Jai Simha. Built with HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>
